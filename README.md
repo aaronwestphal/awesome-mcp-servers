@@ -444,6 +444,7 @@ Papers, datasets, and domain data.
 - Congress (legislative data) — https://github.com/amurshak/congressMCP
 
 ---
+- **[Meridian by Mountain Wave](https://github.com/aaronwestphal/meridian-mcp)** — Remote Streamable HTTP MCP server (`https://meridian.mountainwave.ai/mcp`) indexing 574.8M+ US & global public records across 17 verticals (FDA, USPTO, SEC Form ADV/EDGAR, ERISA 5500, USAspending GovCon, OFAC, Construction Permits, EPA, Courts) with 121 tools, 5 interactive MCP Apps (`ui://`) widgets, OAuth 2.1 CIMD+DCR, and x402 USDC.
 
 ## Category: AI Services (🤝)
 
